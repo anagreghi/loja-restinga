@@ -2,7 +2,7 @@
 
 Loja de moda praia com tema e plugin próprios, sem construtor de páginas. A marca, os produtos e os preços são fictícios, e nenhum pedido é cobrado.
 
-**[Abrir a loja no navegador](https://playground.wordpress.net/?mode=seamless&blueprint-url=https://raw.githubusercontent.com/anagreghi/loja-restinga/main/blueprint.json)**
+**[Abrir a loja no navegador](https://playground.wordpress.net/?mode=seamless&blueprint-url=https://raw.githubusercontent.com/greghiapm/loja-restinga/main/blueprint.json)**
 
 O link monta um WordPress completo no navegador pelo WordPress Playground. A primeira abertura leva cerca de um minuto, e cada visitante tem a sua própria cópia.
 

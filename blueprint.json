@@ -2,7 +2,7 @@
   "$schema": "https://playground.wordpress.net/blueprint-schema.json",
   "meta": {
     "title": "Restinga, loja WooCommerce de demonstração",
-    "author": "anagreghi"
+    "author": "greghiapm"
   },
   "landingPage": "/",
   "preferredVersions": {
@@ -27,7 +27,7 @@
       "step": "installPlugin",
       "pluginData": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/anagreghi/loja-restinga/main/dist/restinga-loja.zip"
+        "url": "https://raw.githubusercontent.com/greghiapm/loja-restinga/main/dist/restinga-loja.zip"
       },
       "options": {
         "activate": true
@@ -37,7 +37,7 @@
       "step": "installTheme",
       "themeData": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/anagreghi/loja-restinga/main/dist/restinga.zip"
+        "url": "https://raw.githubusercontent.com/greghiapm/loja-restinga/main/dist/restinga.zip"
       },
       "options": {
         "activate": true
